@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1660 886" width="1660" height="886" font-family="Arial, Helvetica, sans-serif"><rect width="1660" height="886" fill="#fff"/>
+<text x="40" y="55" font-size="30" text-anchor="start" font-weight="700" fill="#1b1f24">ClapSwitch schematic</text>
+<text x="40" y="84" font-size="18" text-anchor="start" font-weight="400" fill="#555">ESP32 double-clap light switch, as built (low-trigger relay)</text>
+<rect x="1140" y="120" width="480" height="500" rx="4" fill="#fdeeee" stroke="#c62828" stroke-width="2" stroke-dasharray="10 7"/>
+<text x="1380" y="150" font-size="22" text-anchor="middle" font-weight="700" fill="#c62828">220V MAINS: DANGER</text>
+<rect x="620" y="140" width="240" height="470" rx="4" fill="#eef4fb" stroke="#1b1f24" stroke-width="2.5"/>
+<text x="740" y="335" font-size="18" text-anchor="middle" font-weight="700" fill="#1b1f24">U1</text>
+<text x="740" y="362" font-size="21" text-anchor="middle" font-weight="700" fill="#1b1f24">ESP32 DevKit</text>
+<text x="740" y="386" font-size="17" text-anchor="middle" font-weight="400" fill="#1b1f24">(WROOM)</text>
+<text x="740" y="560" font-size="15" text-anchor="middle" font-weight="400" fill="#555">Status LED on board</text>
+<text x="740" y="579" font-size="15" text-anchor="middle" font-weight="400" fill="#555">(GPIO2)</text>
+<rect x="660" y="62" width="160" height="42" rx="4" fill="#fff" stroke="#1b1f24" stroke-width="2.5"/>
+<text x="740" y="89" font-size="17" text-anchor="middle" font-weight="400" fill="#1b1f24">USB 5V charger</text>
+<polyline points="740,104 740,140" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="590,200 620,200" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="630" y="206" font-size="17" text-anchor="start" font-weight="400" fill="#1b1f24">3V3</text>
+<polyline points="590,200 560,200 560,170" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="546,170 574,170" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560" y="161" font-size="17" text-anchor="middle" font-weight="700" fill="#c62828">3V3</text>
+<polyline points="590,260 620,260" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="630" y="266" font-size="17" text-anchor="start" font-weight="400" fill="#1b1f24">GPIO34</text>
+<polyline points="590,470 620,470" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="630" y="476" font-size="17" text-anchor="start" font-weight="400" fill="#1b1f24">GPIO21</text>
+<polyline points="590,510 620,510" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="630" y="516" font-size="17" text-anchor="start" font-weight="400" fill="#1b1f24">GPIO22</text>
+<polyline points="860,200 890,200" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="850" y="206" font-size="17" text-anchor="end" font-weight="400" fill="#1b1f24">VIN / 5V</text>
+<polyline points="890,200 910,200 910,170" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="896,170 924,170" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="910" y="161" font-size="17" text-anchor="middle" font-weight="700" fill="#c62828">5V</text>
+<polyline points="860,260 890,260" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="850" y="266" font-size="17" text-anchor="end" font-weight="400" fill="#1b1f24">GPIO26</text>
+<polyline points="860,520 890,520" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="850" y="526" font-size="17" text-anchor="end" font-weight="400" fill="#1b1f24">GPIO33</text>
+<text x="740" y="602" font-size="17" text-anchor="middle" font-weight="400" fill="#1b1f24">GND</text>
+<polyline points="740,610 740,640" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="724,640 756,640" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="730,647 750,647" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="736,654 744,654" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="170" y="160" width="210" height="190" rx="4" fill="#f3f8ee" stroke="#1b1f24" stroke-width="2.5"/>
+<text x="185" y="190" font-size="18" text-anchor="start" font-weight="700" fill="#1b1f24">U2</text>
+<text x="185" y="217" font-size="20" text-anchor="start" font-weight="700" fill="#1b1f24">MAX9814</text>
+<text x="185" y="241" font-size="16" text-anchor="start" font-weight="400" fill="#1b1f24">microphone</text>
+<text x="370" y="196" font-size="17" text-anchor="end" font-weight="400" fill="#1b1f24">VDD</text>
+<text x="370" y="231" font-size="17" text-anchor="end" font-weight="400" fill="#1b1f24">GAIN</text>
+<text x="370" y="266" font-size="17" text-anchor="end" font-weight="400" fill="#1b1f24">OUT</text>
+<text x="370" y="326" font-size="17" text-anchor="end" font-weight="400" fill="#1b1f24">GND</text>
+<polyline points="380,190 440,190" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="380,225 440,225 440,160" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="440" cy="190" r="4" fill="#1b1f24" stroke="#1b1f24" stroke-width="2.5"/>
+<polyline points="426,160 454,160" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="440" y="151" font-size="17" text-anchor="middle" font-weight="700" fill="#c62828">3V3</text>
+<polyline points="380,260 590,260" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500" y="250" font-size="15" text-anchor="middle" font-weight="400" fill="#555">MIC</text>
+<polyline points="380,320 440,320 440,340" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="424,340 456,340" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="430,347 450,347" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="436,354 444,354" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="170" y="405" width="210" height="185" rx="4" fill="#f3f8ee" stroke="#1b1f24" stroke-width="2.5"/>
+<text x="185" y="435" font-size="18" text-anchor="start" font-weight="700" fill="#1b1f24">U3</text>
+<text x="185" y="462" font-size="20" text-anchor="start" font-weight="700" fill="#1b1f24">OLED</text>
+<text x="185" y="486" font-size="16" text-anchor="start" font-weight="400" fill="#1b1f24">SSD1306 I2C</text>
+<text x="185" y="508" font-size="16" text-anchor="start" font-weight="400" fill="#1b1f24">addr 0x3C</text>
+<text x="370" y="436" font-size="17" text-anchor="end" font-weight="400" fill="#1b1f24">VCC</text>
+<text x="370" y="476" font-size="17" text-anchor="end" font-weight="400" fill="#1b1f24">SDA</text>
+<text x="370" y="516" font-size="17" text-anchor="end" font-weight="400" fill="#1b1f24">SCL</text>
+<text x="370" y="566" font-size="17" text-anchor="end" font-weight="400" fill="#1b1f24">GND</text>
+<polyline points="380,430 440,430 440,412" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="426,412 454,412" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="440" y="403" font-size="17" text-anchor="middle" font-weight="700" fill="#c62828">3V3</text>
+<polyline points="380,470 590,470" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="380,510 590,510" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="510" y="461" font-size="15" text-anchor="middle" font-weight="400" fill="#555">SDA</text>
+<text x="510" y="501" font-size="15" text-anchor="middle" font-weight="400" fill="#555">SCL</text>
+<polyline points="380,560 440,560 440,580" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="424,580 456,580" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="430,587 450,587" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="436,594 444,594" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="890,520 938,520" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="943" cy="520" r="5" fill="#fff" stroke="#1b1f24" stroke-width="2.5"/>
+<circle cx="997" cy="520" r="5" fill="#fff" stroke="#1b1f24" stroke-width="2.5"/>
+<polyline points="938,504 1002,504" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="970,504 970,488" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="958,488 982,488" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1002,520 1040,520 1040,550" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1024,550 1056,550" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1030,557 1050,557" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1036,564 1044,564" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="970" y="552" font-size="18" text-anchor="middle" font-weight="700" fill="#1b1f24">S1</text>
+<text x="970" y="574" font-size="16" text-anchor="middle" font-weight="400" fill="#1b1f24">push button</text>
+<text x="970" y="594" font-size="14" text-anchor="middle" font-weight="400" fill="#555">(internal pull-up)</text>
+<rect x="1010" y="170" width="250" height="290" rx="4" fill="#fff8e6" stroke="#1b1f24" stroke-width="2.5"/>
+<text x="1022" y="450" font-size="16" text-anchor="start" font-weight="700" fill="#1b1f24">K1  5V relay module</text>
+<text x="1020" y="216" font-size="17" text-anchor="start" font-weight="400" fill="#1b1f24">VCC</text>
+<text x="1020" y="266" font-size="17" text-anchor="start" font-weight="400" fill="#1b1f24">IN1</text>
+<text x="1020" y="316" font-size="17" text-anchor="start" font-weight="400" fill="#1b1f24">GND</text>
+<text x="1020" y="366" font-size="17" text-anchor="start" font-weight="400" fill="#1b1f24">GND</text>
+<text x="1020" y="416" font-size="17" text-anchor="start" font-weight="400" fill="#1b1f24">JD-VCC</text>
+<polyline points="1010,210 960,210 960,170" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="946,170 974,170" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="960" y="161" font-size="17" text-anchor="middle" font-weight="700" fill="#c62828">3V3</text>
+<polyline points="890,260 1010,260" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="935" y="250" font-size="15" text-anchor="middle" font-weight="400" fill="#555">RELAY</text>
+<polyline points="1010,310 960,310 960,380" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1010,360 960,360" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="960" cy="360" r="4" fill="#1b1f24" stroke="#1b1f24" stroke-width="2.5"/>
+<polyline points="944,380 976,380" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="950,387 970,387" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="956,394 964,394" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1010,410 900,410 900,390" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="886,390 914,390" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="900" y="381" font-size="17" text-anchor="middle" font-weight="700" fill="#c62828">5V</text>
+<rect x="1085" y="289" width="34" height="56" rx="4" fill="#fff" stroke="#1b1f24" stroke-width="2.5"/>
+<polyline points="1085,345 1119,289" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1102" y="362" font-size="13" text-anchor="middle" font-weight="400" fill="#555">coil</text>
+<polyline points="1119,317 1172,317" fill="none" stroke="#1b1f24" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<rect x="1076" y="217" width="84" height="36" rx="4" fill="#fff" stroke="#555" stroke-width="1.8"/>
+<polyline points="1062,210 1092,210 1092,260 1062,260" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="1083,228 1101,228 1092,241" fill="#1b1f24"/>
+<polyline points="1083,242 1101,242" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1106,231 1126,231" fill="none" stroke="#c62828" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1121,227 1126,231 1121,235" fill="none" stroke="#c62828" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1106,240 1126,240" fill="none" stroke="#c62828" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1121,236 1126,240 1121,244" fill="none" stroke="#c62828" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1136,223 1136,247" fill="none" stroke="#1b1f24" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1136,231 1150,223" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1136,239 1150,247" fill="none" stroke="#1b1f24" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1124" y="204" font-size="13" text-anchor="middle" font-weight="400" fill="#555">optocoupler</text>
+<circle cx="1203" cy="230" r="5" fill="#fff" stroke="#8a4b16" stroke-width="2.5"/>
+<circle cx="1203" cy="350" r="5" fill="#fff" stroke="#8a4b16" stroke-width="2.5"/>
+<polyline points="1208,230 1290,230" fill="none" stroke="#8a4b16" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1208,350 1280,350" fill="none" stroke="#8a4b16" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1150,290 1290,290" fill="none" stroke="#8a4b16" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1150" cy="290" r="5" fill="#8a4b16" stroke="#8a4b16" stroke-width="2.5"/>
+<polyline points="1150,290 1200,345" fill="none" stroke="#8a4b16" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1272,342 1288,358" fill="none" stroke="#8a4b16" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1272,358 1288,342" fill="none" stroke="#8a4b16" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1268" y="222" font-size="16" text-anchor="start" font-weight="700" fill="#1b1f24">NO</text>
+<text x="1268" y="282" font-size="16" text-anchor="start" font-weight="700" fill="#1b1f24">COM</text>
+<text x="1296" y="356" font-size="15" text-anchor="start" font-weight="400" fill="#555">NC (unused)</text>
+<polyline points="1290,290 1345,290" fill="none" stroke="#8a4b16" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1345" y="279" width="70" height="22" rx="4" fill="#fff" stroke="#8a4b16" stroke-width="2.5"/>
+<polyline points="1345,290 1415,290" fill="none" stroke="#8a4b16" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1415,290 1460,290 1460,500" fill="none" stroke="#8a4b16" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1380" y="322" font-size="16" text-anchor="middle" font-weight="700" fill="#1b1f24">F1  1A fuse</text>
+<polyline points="1290,230 1550,230 1550,322" fill="none" stroke="#8a4b16" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1550" cy="350" r="28" fill="#fff" stroke="#1b1f24" stroke-width="2.5"/>
+<polyline points="1530,330 1570,370" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1530,370 1570,330" fill="none" stroke="#1b1f24" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1512" y="340" font-size="17" text-anchor="end" font-weight="700" fill="#1b1f24">LA1</text>
+<text x="1512" y="362" font-size="15" text-anchor="end" font-weight="400" fill="#1b1f24">lamp</text>
+<text x="1512" y="381" font-size="15" text-anchor="end" font-weight="400" fill="#1b1f24">7W</text>
+<polyline points="1550,378 1550,500" fill="none" stroke="#1765c1" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1410" y="500" width="190" height="84" rx="4" fill="#fff" stroke="#1b1f24" stroke-width="2.5"/>
+<text x="1460" y="524" font-size="18" text-anchor="middle" font-weight="700" fill="#8a4b16">L</text>
+<text x="1550" y="524" font-size="18" text-anchor="middle" font-weight="700" fill="#1765c1">N</text>
+<text x="1505" y="552" font-size="17" text-anchor="middle" font-weight="700" fill="#1b1f24">P1  220V AC plug</text>
+<text x="1505" y="573" font-size="14" text-anchor="middle" font-weight="400" fill="#c62828">unplug before touching</text>
+<text x="1452" y="440" font-size="15" text-anchor="end" font-weight="400" fill="#8a4b16">live</text>
+<text x="1542" y="440" font-size="15" text-anchor="end" font-weight="400" fill="#1765c1">neutral</text>
+<text x="1160" y="560" font-size="16" text-anchor="start" font-weight="700" fill="#c62828">Enclose everything</text>
+<text x="1160" y="582" font-size="16" text-anchor="start" font-weight="700" fill="#c62828">in this zone</text>
+<polyline points="40,690 1620,690" fill="none" stroke="#bbb" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="722" font-size="19" text-anchor="start" font-weight="700" fill="#1b1f24">Notes</text>
+<text x="40" y="750" font-size="17" text-anchor="start" font-weight="400" fill="#1b1f24">1.  All GND symbols are joined. All 3V3 symbols are joined. All 5V symbols are joined.</text>
+<text x="40" y="776" font-size="17" text-anchor="start" font-weight="400" fill="#1b1f24">2.  K1 is drawn switched off: COM rests on NC, so the lamp is off. IN1 LOW switches it on (RELAY_ACTIVE_HIGH = false).</text>
+<text x="40" y="802" font-size="17" text-anchor="start" font-weight="400" fill="#1b1f24">3.  Never connect the laptop USB while P1 is plugged in. The mains wiring must never touch the breadboard.</text>
+<text x="40" y="828" font-size="17" text-anchor="start" font-weight="400" fill="#1b1f24">4.  Earth any metal lamp or enclosure parts. Mic GAIN to 3V3 sets 40dB.</text>
+<text x="40" y="854" font-size="17" text-anchor="start" font-weight="400" fill="#1b1f24">5.  Take the jumper off between VCC and JD-VCC on K1. With it on, 5V reaches the 3V3 pin.</text>
+</svg>
